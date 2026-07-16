@@ -31,6 +31,9 @@ export default function Home() {
             <a href="mailto:bravodimasananda@gmail.com" className={styles.secondaryBtn}>
               Contact Me
             </a>
+            <a href="/dimas_ananda_cv.pdf" download="Dimas_Ananda_CV.pdf" className={styles.secondaryBtn} style={{ gap: '0.5rem' }}>
+              <Download size={18} /> Download CV
+            </a>
           </div>
         </div>
       </section>
