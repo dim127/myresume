@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dimas Ananda - CV</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background: #fff;
+      font-size: 11pt;
+      line-height: 1.5;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      padding: 20mm;
+      margin: 0 auto;
+      box-sizing: border-box;
+      background: white;
+    }
+    header {
+      border-bottom: 2px solid #222;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 5px 0; font-size: 24pt; color: #111; }
+    .subtitle { font-size: 14pt; color: #555; margin: 0 0 10px 0; font-weight: normal; }
+    .contact-info { display: flex; gap: 15px; font-size: 10pt; color: #444; flex-wrap: wrap; }
+    .contact-info a { color: #0066cc; text-decoration: none; }
+    
+    .section-title {
+      font-size: 14pt;
+      color: #111;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 20px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .skill-pill {
+      background: #f0f0f0;
+      padding: 4px 10px;
+      border-radius: 15px;
+      font-size: 9.5pt;
+      border: 1px solid #e0e0e0;
+    }
+    
+    .project { margin-bottom: 15px; }
+    .project-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
+    .project-title { font-size: 12pt; font-weight: bold; margin: 0; }
+    .project-date { font-size: 10pt; color: #666; }
+    .project-role { font-weight: bold; font-style: italic; font-size: 10.5pt; color: #444; margin-bottom: 5px; }
+    .project-tech { font-size: 9.5pt; color: #555; margin-bottom: 8px; }
+    .project-tech span { font-weight: bold; color: #333; }
+    
+    ul { margin: 0; padding-left: 20px; font-size: 10.5pt; }
+    li { margin-bottom: 4px; }
+    
+    @media print {
+      body { background: none; }
+      .page { margin: 0; box-shadow: none; padding: 15mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Dimas Ananda</h1>
+      <h2 class="subtitle">IT Specialist & Fullstack Software Engineer</h2>
+      <div class="contact-info">
+        <span>Email: bravodimasananda@gmail.com</span>
+        <span>LinkedIn: linkedin.com/in/dimas-ananda-0b4336223</span>
+        <span>GitHub: github.com/dim127</span>
+      </div>
+    </header>
+
+    <div class="section">
+      <h2 class="section-title">Summary</h2>
+      <p style="margin-top:0;">A versatile IT professional and Engineer with expertise spanning full-stack software development, blockchain architecture (Web3), AI implementation, and enterprise network infrastructure. Proven ability to architect secure systems, deploy robust backend APIs, and configure hardware networking equipment.</p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Core Competencies & Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-pill">Python</span>
+        <span class="skill-pill">Go (Golang)</span>
+        <span class="skill-pill">Java & Kotlin</span>
+        <span class="skill-pill">React.js & Next.js</span>
+        <span class="skill-pill">TypeScript</span>
+        <span class="skill-pill">Solidity & Web3.js</span>
+        <span class="skill-pill">IPFS</span>
+        <span class="skill-pill">TensorFlow & OpenCV</span>
+        <span class="skill-pill">Debian Linux</span>
+        <span class="skill-pill">Mikrotik</span>
+        <span class="skill-pill">SaaS Architecture</span>
+        <span class="skill-pill">Fiber Optic Networks</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Key Projects & Experience</h2>
+      
+      <div class="project">
+        <div class="project-header">
+          <h3 class="project-title">Medblock - Decentralized Healthcare Records</h3>
+          <span class="project-date">Feb 2025 – Present</span>
+        </div>
+        <div class="project-role">Blockchain / Web3 Developer</div>
+        <div class="project-tech"><span>Technologies:</span> Solidity, Ethereum, React.js, Web3.js, IPFS</div>
+        <ul>
+          <li>Designed and deployed secure smart contracts on Ethereum for strict access control of patient medical records.</li>
+          <li>Integrated IPFS for decentralized, immutable, and encrypted storage of medical files to ensure zero single points of failure.</li>
+          <li>Built a highly responsive Web3 frontend interface for healthcare providers and patients using React.js.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3 class="project-title">Payroll SaaS Backend</h3>
+          <span class="project-date">Mar 2026</span>
+        </div>
+        <div class="project-role">Backend Engineer</div>
+        <div class="project-tech"><span>Technologies:</span> Go (Golang), SaaS Architecture, API Design</div>
+        <ul>
+          <li>Engineered high-performance RESTful backend services in Go for a scalable Software-as-a-Service payroll platform.</li>
+          <li>Designed scalable database schemas capable of handling multi-tenant payroll processing.</li>
+          <li>Ensured strict data security and rapid processing times tailored for enterprise-level payroll calculations.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3 class="project-title">Real-Time Object Detection System</h3>
+          <span class="project-date">Nov 2024 – Jan 2025</span>
+        </div>
+        <div class="project-role">AI / Computer Vision Developer</div>
+        <div class="project-tech"><span>Technologies:</span> Python, TensorFlow, OpenCV, NumPy</div>
+        <ul>
+          <li>Developed a live object detection application leveraging Python's AI library ecosystem.</li>
+          <li>Optimized model inference for real-time webcam input, utilizing OpenCV for rapid frame preprocessing.</li>
+          <li>Achieved consistently high accuracy in classifying and tracking multiple concurrent objects.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3 class="project-title">Network Server Infrastructure Build</h3>
+          <span class="project-date">Jan 2019 – Feb 2019</span>
+        </div>
+        <div class="project-role">Systems & Network Administrator</div>
+        <div class="project-tech"><span>Technologies:</span> Debian Linux, Mikrotik, Apache, Postfix, SMB</div>
+        <ul>
+          <li>Architected and deployed a unified server environment using Debian Linux and Mikrotik routing for traffic management.</li>
+          <li>Configured internal File Sharing (SMB) and Mail Servers (Postfix), ensuring secure internal communications.</li>
+          <li>Set up comprehensive DNS rules and deployed Apache web servers for internal tooling.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3 class="project-title">Enterprise Network & Fiber Optic Maintenance</h3>
+          <span class="project-date">Jan 2018 – Mar 2018</span>
+        </div>
+        <div class="project-role">Network Technician Intern @ PT. Telkom Indonesia</div>
+        <div class="project-tech"><span>Technologies:</span> Fiber Optic, Network Troubleshooting, Performance Monitoring</div>
+        <ul>
+          <li>Performed critical network maintenance and diagnostics for enterprise-grade fiber infrastructure.</li>
+          <li>Troubleshot physically damaged and signal-degraded cables to restore maximum network uptime.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
