@@ -2,6 +2,7 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import ArchitectureDiagram from '@/components/ui/ArchitectureDiagram';
 import styles from './page.module.css';
 
 const projectsData = {
@@ -90,6 +91,8 @@ export default async function ProjectCaseStudy({ params }: { params: Promise<{ s
       </header>
 
       <div className={styles.content}>
+        <ArchitectureDiagram slug={slug} />
+
         <section className={styles.section}>
           <h2>Overview</h2>
           <p>{project.overview}</p>
