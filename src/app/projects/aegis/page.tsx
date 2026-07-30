@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Github, ExternalLink } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import ArchitectureDiagram from '@/components/ui/ArchitectureDiagram';
 import styles from '../../page.module.css';
 
