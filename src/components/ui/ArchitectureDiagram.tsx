@@ -4,7 +4,7 @@ import React from 'react';
 import { 
   Server, Globe, Cpu, Shield, Users, Database, 
   Activity, HardDrive, Network, Box, ArrowRight, Lock, 
-  Eye, FileCode2
+  Eye, FileCode2, BarChart2, Bot, Send
 } from 'lucide-react';
 import styles from './ArchitectureDiagram.module.css';
 
@@ -87,6 +87,16 @@ export default function ArchitectureDiagram({ slug }: DiagramProps) {
             <Node icon={Network} label="Fiber Optic Node" sublabel="Physical Layer" />
             <Arrow />
             <Node icon={Server} label="Enterprise Core" sublabel="Main Infrastructure" />
+          </div>
+        );
+      case 'aegis':
+        return (
+          <div className={styles.flow}>
+            <Node icon={BarChart2} label="Market Feed" sublabel="Crypto & Stocks" />
+            <Arrow />
+            <Node icon={Bot} label="Python Engine" sublabel="SMC Setup Scanner" />
+            <Arrow />
+            <Node icon={Send} label="Telegram" sublabel="Trade Signals" />
           </div>
         );
       default:

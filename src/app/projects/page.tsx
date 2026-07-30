@@ -6,6 +6,13 @@ import styles from '../page.module.css';
 export default function Projects() {
   const projects = [
     {
+      title: "Aegis - SMC Trading Bot",
+      slug: "aegis",
+      date: "2025 - Present",
+      description: "An automated trading bot designed for futures markets across Crypto, Stocks, and Commodities. Aegis continuously scans highly liquid assets and interfaces with Telegram to dispatch high-probability trade setups based on the Smart Money Concept (SMC) strategy.",
+      role: "Solo Developer / Creator"
+    },
+    {
       title: "Medblock - Decentralized Healthcare Records",
       slug: "medblock",
       date: "Feb 2025 - Present",

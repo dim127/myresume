@@ -85,6 +85,14 @@ export default function Home() {
           <Link href="/projects" className={styles.viewAll}>View All</Link>
         </div>
         <div className={styles.projectGrid}>
+          <Link href="/projects/aegis" className={styles.projectCard}>
+            <div className={styles.projectContent}>
+              <span className={styles.projectDate}>2025 - Present</span>
+              <h3>Aegis - SMC Trading Bot</h3>
+              <p>Automated futures trading bot for Crypto & Stocks, dispatching Smart Money Concept signals via Telegram.</p>
+              <span className={styles.readMore}>View Case Study <ArrowRight size={16} /></span>
+            </div>
+          </Link>
           <Link href="/projects/medblock" className={styles.projectCard}>
             <div className={styles.projectContent}>
               <span className={styles.projectDate}>Feb 2025 - Present</span>
